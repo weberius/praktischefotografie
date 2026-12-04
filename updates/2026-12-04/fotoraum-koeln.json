@@ -1,0 +1,49 @@
+{
+  "venueId": "fotoraum-koeln",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "photographers",
+      "op": "add",
+      "record": {
+        "name": "Yohanne Lamoulère",
+        "id": "yohanne-lamoulere"
+      },
+      "evidence": {
+        "url": "https://www.fotoraum-koeln.de/category/wir-haben-gaste/aktuell/",
+        "excerpt": "YOHANNE LAMOULÈREGYPTIS & PROTIS21.11.26-10.01.27"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "exhibitions",
+      "op": "add",
+      "record": {
+        "title": "GYPTIS & PROTIS",
+        "startDate": "2026-11-21",
+        "endDate": "2027-01-10",
+        "type": "solo",
+        "photographerIds": [
+          "yohanne-lamoulere"
+        ],
+        "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles.",
+        "venueId": "fotoraum-koeln",
+        "id": "gyptis-protis-2026"
+      },
+      "evidence": {
+        "url": "https://www.fotoraum-koeln.de/category/wir-haben-gaste/aktuell/",
+        "excerpt": "YOHANNE LAMOULÈREGYPTIS & PROTIS21.11.26-10.01.27"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}

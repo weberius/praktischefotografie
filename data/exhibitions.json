@@ -334,5 +334,43 @@
     ],
     "description": "Multimediale Installation in Bild, Ton und Video von Nino Sable und Benno Schlicht im Projektraum Fotografie.",
     "id": "verhaeltnisse-2026"
+  },
+  {
+    "title": "Fluchtpunkt Paris",
+    "startDate": "2026-10-15",
+    "endDate": "2027-02-07",
+    "type": "group",
+    "photographerIds": [
+      "gisele-freund",
+      "rogi-andre",
+      "madame-d-ora"
+    ],
+    "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora.",
+    "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+    "id": "fluchtpunkt-paris-2026"
+  },
+  {
+    "title": "Katharina Sieverding & Joseph Beuys",
+    "startDate": "2026-10-11",
+    "endDate": "2027-02-07",
+    "type": "solo",
+    "photographerIds": [
+      "katharina-sieverding"
+    ],
+    "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969.",
+    "venueId": "museum-schloss-moyland",
+    "id": "katharina-sieverding-joseph-beuys-2026"
+  },
+  {
+    "title": "GYPTIS & PROTIS",
+    "startDate": "2026-11-21",
+    "endDate": "2027-01-10",
+    "type": "solo",
+    "photographerIds": [
+      "yohanne-lamoulere"
+    ],
+    "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles.",
+    "venueId": "fotoraum-koeln",
+    "id": "gyptis-protis-2026"
   }
 ]

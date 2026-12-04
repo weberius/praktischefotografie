@@ -1,0 +1,85 @@
+{
+  "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "photographers",
+      "op": "add",
+      "record": {
+        "name": "Gisèle Freund",
+        "id": "gisele-freund"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "Fluchtpunkt Paris Gisèle Freund, Rogi André, Madame d’Ora zur Ausstellung 15.10.2026 – 07.02.2027"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "photographers",
+      "op": "add",
+      "record": {
+        "name": "Rogi André",
+        "id": "rogi-andre"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "Fluchtpunkt Paris Gisèle Freund, Rogi André, Madame d’Ora zur Ausstellung 15.10.2026 – 07.02.2027"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "photographers",
+      "op": "add",
+      "record": {
+        "name": "Madame d’Ora",
+        "id": "madame-d-ora"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "Fluchtpunkt Paris Gisèle Freund, Rogi André, Madame d’Ora zur Ausstellung 15.10.2026 – 07.02.2027"
+      },
+      "id": "c3",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "exhibitions",
+      "op": "add",
+      "record": {
+        "title": "Fluchtpunkt Paris",
+        "startDate": "2026-10-15",
+        "endDate": "2027-02-07",
+        "type": "group",
+        "photographerIds": [
+          "gisele-freund",
+          "rogi-andre",
+          "madame-d-ora"
+        ],
+        "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora.",
+        "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+        "id": "fluchtpunkt-paris-2026"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "Fluchtpunkt Paris Gisèle Freund, Rogi André, Madame d’Ora zur Ausstellung 15.10.2026 – 07.02.2027"
+      },
+      "id": "c4",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}

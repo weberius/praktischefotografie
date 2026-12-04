@@ -1,0 +1,49 @@
+{
+  "venueId": "museum-schloss-moyland",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "photographers",
+      "op": "add",
+      "record": {
+        "name": "Katharina Sieverding",
+        "id": "katharina-sieverding"
+      },
+      "evidence": {
+        "url": "https://moyland.de/veranstaltungen/individuelle-fuehrungen-und-workshops-fuer-gruppen/",
+        "excerpt": "Ausstellung Katharina Sieverding & Joseph Beuys (11. Oktober 2026 bis 7. Februar 2027)"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "exhibitions",
+      "op": "add",
+      "record": {
+        "title": "Katharina Sieverding & Joseph Beuys",
+        "startDate": "2026-10-11",
+        "endDate": "2027-02-07",
+        "type": "solo",
+        "photographerIds": [
+          "katharina-sieverding"
+        ],
+        "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969.",
+        "venueId": "museum-schloss-moyland",
+        "id": "katharina-sieverding-joseph-beuys-2026"
+      },
+      "evidence": {
+        "url": "https://moyland.de/veranstaltungen/individuelle-fuehrungen-und-workshops-fuer-gruppen/",
+        "excerpt": "Ausstellung Katharina Sieverding & Joseph Beuys (11. Oktober 2026 bis 7. Februar 2027)"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}

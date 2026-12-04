@@ -978,5 +978,173 @@
       "verhaeltnisse-2026"
     ],
     "contentFile": "content/posts/verhaeltnisse-2026-ende.md"
+  },
+  {
+    "id": "fluchtpunkt-paris-2026-neu",
+    "slug": "fluchtpunkt-paris-2026-neu",
+    "title": "Fluchtpunkt Paris in Bonn",
+    "date": "2026-12-04",
+    "excerpt": "Neu im LVR-LandesMuseum Bonn: Die Ausstellung „Fluchtpunkt Paris“ läuft vom 15. Oktober 2026 bis 7. Februar 2027.",
+    "linkedVenueIds": [
+      "lvr-landesmuseum-bonn-fotosammlung"
+    ],
+    "linkedExhibitionIds": [
+      "fluchtpunkt-paris-2026"
+    ],
+    "contentFile": "content/posts/fluchtpunkt-paris-2026-neu.md"
+  },
+  {
+    "id": "fluchtpunkt-paris-2026-eroeffnung",
+    "slug": "fluchtpunkt-paris-2026-eroeffnung",
+    "title": "Fluchtpunkt Paris in Bonn",
+    "date": "2026-10-15",
+    "excerpt": "Am 15. Oktober 2026 beginnt im LVR-LandesMuseum Bonn die Ausstellung „Fluchtpunkt Paris“, sie ist bis 7. Februar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "lvr-landesmuseum-bonn-fotosammlung"
+    ],
+    "linkedExhibitionIds": [
+      "fluchtpunkt-paris-2026"
+    ],
+    "contentFile": "content/posts/fluchtpunkt-paris-2026-eroeffnung.md"
+  },
+  {
+    "id": "fluchtpunkt-paris-2026-endet-bald",
+    "slug": "fluchtpunkt-paris-2026-endet-bald",
+    "title": "Fluchtpunkt Paris in Bonn",
+    "date": "2027-01-24",
+    "excerpt": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "lvr-landesmuseum-bonn-fotosammlung"
+    ],
+    "linkedExhibitionIds": [
+      "fluchtpunkt-paris-2026"
+    ],
+    "contentFile": "content/posts/fluchtpunkt-paris-2026-endet-bald.md"
+  },
+  {
+    "id": "fluchtpunkt-paris-2026-ende",
+    "slug": "fluchtpunkt-paris-2026-ende",
+    "title": "Fluchtpunkt Paris in Bonn",
+    "date": "2027-02-08",
+    "excerpt": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endete am 7. Februar 2027; sie lief seit 15. Oktober 2026.",
+    "linkedVenueIds": [
+      "lvr-landesmuseum-bonn-fotosammlung"
+    ],
+    "linkedExhibitionIds": [
+      "fluchtpunkt-paris-2026"
+    ],
+    "contentFile": "content/posts/fluchtpunkt-paris-2026-ende.md"
+  },
+  {
+    "id": "katharina-sieverding-joseph-beuys-2026-neu",
+    "slug": "katharina-sieverding-joseph-beuys-2026-neu",
+    "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+    "date": "2026-12-04",
+    "excerpt": "Neu im Schloss Moyland: Die Ausstellung „Katharina Sieverding & Joseph Beuys“ läuft vom 11. Oktober 2026 bis 7. Februar 2027.",
+    "linkedVenueIds": [
+      "museum-schloss-moyland"
+    ],
+    "linkedExhibitionIds": [
+      "katharina-sieverding-joseph-beuys-2026"
+    ],
+    "contentFile": "content/posts/katharina-sieverding-joseph-beuys-2026-neu.md"
+  },
+  {
+    "id": "katharina-sieverding-joseph-beuys-2026-eroeffnung",
+    "slug": "katharina-sieverding-joseph-beuys-2026-eroeffnung",
+    "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+    "date": "2026-10-11",
+    "excerpt": "Am 11. Oktober 2026 beginnt im Schloss Moyland die Ausstellung „Katharina Sieverding & Joseph Beuys“, sie ist bis 7. Februar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "museum-schloss-moyland"
+    ],
+    "linkedExhibitionIds": [
+      "katharina-sieverding-joseph-beuys-2026"
+    ],
+    "contentFile": "content/posts/katharina-sieverding-joseph-beuys-2026-eroeffnung.md"
+  },
+  {
+    "id": "katharina-sieverding-joseph-beuys-2026-endet-bald",
+    "slug": "katharina-sieverding-joseph-beuys-2026-endet-bald",
+    "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+    "date": "2027-01-24",
+    "excerpt": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "museum-schloss-moyland"
+    ],
+    "linkedExhibitionIds": [
+      "katharina-sieverding-joseph-beuys-2026"
+    ],
+    "contentFile": "content/posts/katharina-sieverding-joseph-beuys-2026-endet-bald.md"
+  },
+  {
+    "id": "katharina-sieverding-joseph-beuys-2026-ende",
+    "slug": "katharina-sieverding-joseph-beuys-2026-ende",
+    "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+    "date": "2027-02-08",
+    "excerpt": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endete am 7. Februar 2027; sie lief seit 11. Oktober 2026.",
+    "linkedVenueIds": [
+      "museum-schloss-moyland"
+    ],
+    "linkedExhibitionIds": [
+      "katharina-sieverding-joseph-beuys-2026"
+    ],
+    "contentFile": "content/posts/katharina-sieverding-joseph-beuys-2026-ende.md"
+  },
+  {
+    "id": "gyptis-protis-2026-neu",
+    "slug": "gyptis-protis-2026-neu",
+    "title": "GYPTIS & PROTIS in Köln",
+    "date": "2026-12-04",
+    "excerpt": "Neu im fotoraum köln: Die Ausstellung „GYPTIS & PROTIS“ läuft vom 21. November 2026 bis 10. Januar 2027.",
+    "linkedVenueIds": [
+      "fotoraum-koeln"
+    ],
+    "linkedExhibitionIds": [
+      "gyptis-protis-2026"
+    ],
+    "contentFile": "content/posts/gyptis-protis-2026-neu.md"
+  },
+  {
+    "id": "gyptis-protis-2026-eroeffnung",
+    "slug": "gyptis-protis-2026-eroeffnung",
+    "title": "GYPTIS & PROTIS in Köln",
+    "date": "2026-11-21",
+    "excerpt": "Am 21. November 2026 beginnt im fotoraum köln die Ausstellung „GYPTIS & PROTIS“, sie ist bis 10. Januar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "fotoraum-koeln"
+    ],
+    "linkedExhibitionIds": [
+      "gyptis-protis-2026"
+    ],
+    "contentFile": "content/posts/gyptis-protis-2026-eroeffnung.md"
+  },
+  {
+    "id": "gyptis-protis-2026-endet-bald",
+    "slug": "gyptis-protis-2026-endet-bald",
+    "title": "GYPTIS & PROTIS in Köln",
+    "date": "2026-12-27",
+    "excerpt": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endet bald: Sie ist nur noch bis 10. Januar 2027 zu sehen.",
+    "linkedVenueIds": [
+      "fotoraum-koeln"
+    ],
+    "linkedExhibitionIds": [
+      "gyptis-protis-2026"
+    ],
+    "contentFile": "content/posts/gyptis-protis-2026-endet-bald.md"
+  },
+  {
+    "id": "gyptis-protis-2026-ende",
+    "slug": "gyptis-protis-2026-ende",
+    "title": "GYPTIS & PROTIS in Köln",
+    "date": "2027-01-11",
+    "excerpt": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endete am 10. Januar 2027; sie lief seit 21. November 2026.",
+    "linkedVenueIds": [
+      "fotoraum-koeln"
+    ],
+    "linkedExhibitionIds": [
+      "gyptis-protis-2026"
+    ],
+    "contentFile": "content/posts/gyptis-protis-2026-ende.md"
   }
 ]

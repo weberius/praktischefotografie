@@ -6,6 +6,9 @@
   "portsAttributes": {
     "4200": { "label": "Angular Dev-Server", "onAutoForward": "notify" }
   },
+  "remoteEnv": {
+    "OLLAMA_API_BASE": "http://host.docker.internal:11434"
+  },
   "mounts": [
     // node_modules in benannten Volumes: schneller und ohne Konflikt mit dem Host (macOS)
     "source=pf-node-modules-root,target=${containerWorkspaceFolder}/node_modules,type=volume",
@@ -21,7 +24,8 @@
         "dbaeumer.vscode-eslint",
         "angular.ng-template",
         "esbenp.prettier-vscode",
-        "anthropic.claude-code"
+        "anthropic.claude-code",
+        "ms-python.python"
       ]
     }
   }

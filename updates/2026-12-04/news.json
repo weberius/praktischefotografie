@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "id": "fluchtpunkt-paris-2026-neu",
+      "occasion": "neu",
+      "exhibitionId": "fluchtpunkt-paris-2026",
+      "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+      "date": "2026-12-04",
+      "kind": "anlegen",
+      "expectedTitle": "Fluchtpunkt Paris in Bonn",
+      "context": {
+        "exhibition": {
+          "title": "Fluchtpunkt Paris",
+          "type": "group",
+          "startDate": "2026-10-15",
+          "endDate": "2027-02-07",
+          "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora."
+        },
+        "venue": {
+          "name": "LVR-LandesMuseum Bonn – Fotografische Sammlung",
+          "shortName": "LVR-LandesMuseum Bonn",
+          "city": "Bonn",
+          "website": "https://landesmuseum-bonn.lvr.de/"
+        },
+        "photographers": [
+          {
+            "name": "Gisèle Freund",
+            "bio": null
+          },
+          {
+            "name": "Rogi André",
+            "bio": null
+          },
+          {
+            "name": "Madame d’Ora",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Fluchtpunkt Paris in Bonn",
+      "text": "Neu im LVR-LandesMuseum Bonn: Die Ausstellung „Fluchtpunkt Paris“ läuft vom 15. Oktober 2026 bis 7. Februar 2027. Die Ausstellung lädt zu einem Kurztrip in das Paris der 1920er-Jahre ein und zeigt Fotografien von Gisèle Freund, Rogi André und Madame d’Ora. Ein Besuch lohnt sich für alle, die sich für das Werk von Gisèle Freund, Rogi André und Madame d’Ora interessieren. Informationen zu Öffnungszeiten und Eintritt gibt es beim LVR-LandesMuseum Bonn.",
+      "excerpt": "Neu im LVR-LandesMuseum Bonn: Die Ausstellung „Fluchtpunkt Paris“ läuft vom 15. Oktober 2026 bis 7. Februar 2027.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "fluchtpunkt-paris-2026-eroeffnung",
+      "occasion": "eroeffnung",
+      "exhibitionId": "fluchtpunkt-paris-2026",
+      "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+      "date": "2026-10-15",
+      "kind": "anlegen",
+      "expectedTitle": "Fluchtpunkt Paris in Bonn",
+      "context": {
+        "exhibition": {
+          "title": "Fluchtpunkt Paris",
+          "type": "group",
+          "startDate": "2026-10-15",
+          "endDate": "2027-02-07",
+          "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora."
+        },
+        "venue": {
+          "name": "LVR-LandesMuseum Bonn – Fotografische Sammlung",
+          "shortName": "LVR-LandesMuseum Bonn",
+          "city": "Bonn",
+          "website": "https://landesmuseum-bonn.lvr.de/"
+        },
+        "photographers": [
+          {
+            "name": "Gisèle Freund",
+            "bio": null
+          },
+          {
+            "name": "Rogi André",
+            "bio": null
+          },
+          {
+            "name": "Madame d’Ora",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Fluchtpunkt Paris in Bonn",
+      "text": "Am 15. Oktober 2026 beginnt im LVR-LandesMuseum Bonn die Ausstellung „Fluchtpunkt Paris“, sie ist bis 7. Februar 2027 zu sehen. Die Ausstellung lädt zu einem Kurztrip in das Paris der 1920er-Jahre ein und zeigt Fotografien von Gisèle Freund, Rogi André und Madame d’Ora. Zu sehen sind Arbeiten von Gisèle Freund, Rogi André und Madame d’Ora. Die Gruppenausstellung findet im LVR-LandesMuseum Bonn in Bonn statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Am 15. Oktober 2026 beginnt im LVR-LandesMuseum Bonn die Ausstellung „Fluchtpunkt Paris“, sie ist bis 7. Februar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "fluchtpunkt-paris-2026-endet-bald",
+      "occasion": "endet-bald",
+      "exhibitionId": "fluchtpunkt-paris-2026",
+      "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+      "date": "2027-01-24",
+      "kind": "anlegen",
+      "expectedTitle": "Fluchtpunkt Paris in Bonn",
+      "context": {
+        "exhibition": {
+          "title": "Fluchtpunkt Paris",
+          "type": "group",
+          "startDate": "2026-10-15",
+          "endDate": "2027-02-07",
+          "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora."
+        },
+        "venue": {
+          "name": "LVR-LandesMuseum Bonn – Fotografische Sammlung",
+          "shortName": "LVR-LandesMuseum Bonn",
+          "city": "Bonn",
+          "website": "https://landesmuseum-bonn.lvr.de/"
+        },
+        "photographers": [
+          {
+            "name": "Gisèle Freund",
+            "bio": null
+          },
+          {
+            "name": "Rogi André",
+            "bio": null
+          },
+          {
+            "name": "Madame d’Ora",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Fluchtpunkt Paris in Bonn",
+      "text": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen. Die Ausstellung lädt zu einem Kurztrip in das Paris der 1920er-Jahre ein und zeigt Fotografien von Gisèle Freund, Rogi André und Madame d’Ora. Wer die Arbeiten von Gisèle Freund, Rogi André und Madame d’Ora noch sehen möchte, sollte den Besuch bald einplanen. Die Gruppenausstellung findet im LVR-LandesMuseum Bonn in Bonn statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "fluchtpunkt-paris-2026-ende",
+      "occasion": "ende",
+      "exhibitionId": "fluchtpunkt-paris-2026",
+      "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+      "date": "2027-02-08",
+      "kind": "anlegen",
+      "expectedTitle": "Fluchtpunkt Paris in Bonn",
+      "context": {
+        "exhibition": {
+          "title": "Fluchtpunkt Paris",
+          "type": "group",
+          "startDate": "2026-10-15",
+          "endDate": "2027-02-07",
+          "description": "Ausstellung zum Paris der 1920er-Jahre mit Fotografien von Gisèle Freund, Rogi André und Madame d’Ora."
+        },
+        "venue": {
+          "name": "LVR-LandesMuseum Bonn – Fotografische Sammlung",
+          "shortName": "LVR-LandesMuseum Bonn",
+          "city": "Bonn",
+          "website": "https://landesmuseum-bonn.lvr.de/"
+        },
+        "photographers": [
+          {
+            "name": "Gisèle Freund",
+            "bio": null
+          },
+          {
+            "name": "Rogi André",
+            "bio": null
+          },
+          {
+            "name": "Madame d’Ora",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Fluchtpunkt Paris in Bonn",
+      "text": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endete am 7. Februar 2027; sie lief seit 15. Oktober 2026. Die Ausstellung lädt zu einem Kurztrip in das Paris der 1920er-Jahre ein und zeigt Fotografien von Gisèle Freund, Rogi André und Madame d’Ora. Gezeigt wurden Arbeiten von Gisèle Freund, Rogi André und Madame d’Ora. Die Gruppenausstellung findet im LVR-LandesMuseum Bonn in Bonn statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Die Ausstellung „Fluchtpunkt Paris“ im LVR-LandesMuseum Bonn endete am 7. Februar 2027; sie lief seit 15. Oktober 2026.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "katharina-sieverding-joseph-beuys-2026-neu",
+      "occasion": "neu",
+      "exhibitionId": "katharina-sieverding-joseph-beuys-2026",
+      "venueId": "museum-schloss-moyland",
+      "date": "2026-12-04",
+      "kind": "anlegen",
+      "expectedTitle": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "context": {
+        "exhibition": {
+          "title": "Katharina Sieverding & Joseph Beuys",
+          "type": "solo",
+          "startDate": "2026-10-11",
+          "endDate": "2027-02-07",
+          "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969."
+        },
+        "venue": {
+          "name": "Stiftung Museum Schloss Moyland – Sammlung van der Grinten – Joseph Beuys Archiv des Landes Nordrhein-Westfalen",
+          "shortName": "Schloss Moyland",
+          "city": "Bedburg-Hau",
+          "website": "https://moyland.de/"
+        },
+        "photographers": [
+          {
+            "name": "Katharina Sieverding",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "text": "Neu im Schloss Moyland: Die Ausstellung „Katharina Sieverding & Joseph Beuys“ läuft vom 11. Oktober 2026 bis 7. Februar 2027. Katharina Sieverding tritt darin in den Dialog mit ihrem ehemaligen Professor Joseph Beuys. Im Fokus steht ihre Zeit an der Düsseldorfer Kunstakademie, unter anderem mit der Filmarbeit „Eigenbewegung“ von 1969. Ein Besuch lohnt sich für alle, die sich für das Werk von Katharina Sieverding interessieren. Informationen zu Öffnungszeiten und Eintritt gibt es beim Schloss Moyland.",
+      "excerpt": "Neu im Schloss Moyland: Die Ausstellung „Katharina Sieverding & Joseph Beuys“ läuft vom 11. Oktober 2026 bis 7. Februar 2027.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "katharina-sieverding-joseph-beuys-2026-eroeffnung",
+      "occasion": "eroeffnung",
+      "exhibitionId": "katharina-sieverding-joseph-beuys-2026",
+      "venueId": "museum-schloss-moyland",
+      "date": "2026-10-11",
+      "kind": "anlegen",
+      "expectedTitle": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "context": {
+        "exhibition": {
+          "title": "Katharina Sieverding & Joseph Beuys",
+          "type": "solo",
+          "startDate": "2026-10-11",
+          "endDate": "2027-02-07",
+          "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969."
+        },
+        "venue": {
+          "name": "Stiftung Museum Schloss Moyland – Sammlung van der Grinten – Joseph Beuys Archiv des Landes Nordrhein-Westfalen",
+          "shortName": "Schloss Moyland",
+          "city": "Bedburg-Hau",
+          "website": "https://moyland.de/"
+        },
+        "photographers": [
+          {
+            "name": "Katharina Sieverding",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "text": "Am 11. Oktober 2026 beginnt im Schloss Moyland die Ausstellung „Katharina Sieverding & Joseph Beuys“, sie ist bis 7. Februar 2027 zu sehen. Katharina Sieverding tritt darin in den Dialog mit ihrem ehemaligen Professor Joseph Beuys. Im Fokus steht ihre Zeit an der Düsseldorfer Kunstakademie, unter anderem mit der Filmarbeit „Eigenbewegung“ von 1969. Zu sehen sind Arbeiten von Katharina Sieverding. Die Einzelausstellung findet im Schloss Moyland in Bedburg-Hau statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Am 11. Oktober 2026 beginnt im Schloss Moyland die Ausstellung „Katharina Sieverding & Joseph Beuys“, sie ist bis 7. Februar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "katharina-sieverding-joseph-beuys-2026-endet-bald",
+      "occasion": "endet-bald",
+      "exhibitionId": "katharina-sieverding-joseph-beuys-2026",
+      "venueId": "museum-schloss-moyland",
+      "date": "2027-01-24",
+      "kind": "anlegen",
+      "expectedTitle": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "context": {
+        "exhibition": {
+          "title": "Katharina Sieverding & Joseph Beuys",
+          "type": "solo",
+          "startDate": "2026-10-11",
+          "endDate": "2027-02-07",
+          "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969."
+        },
+        "venue": {
+          "name": "Stiftung Museum Schloss Moyland – Sammlung van der Grinten – Joseph Beuys Archiv des Landes Nordrhein-Westfalen",
+          "shortName": "Schloss Moyland",
+          "city": "Bedburg-Hau",
+          "website": "https://moyland.de/"
+        },
+        "photographers": [
+          {
+            "name": "Katharina Sieverding",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "text": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen. Katharina Sieverding tritt darin in den Dialog mit ihrem ehemaligen Professor Joseph Beuys. Im Fokus steht ihre Zeit an der Düsseldorfer Kunstakademie, unter anderem mit der Filmarbeit „Eigenbewegung“ von 1969. Wer die Arbeiten von Katharina Sieverding noch sehen möchte, sollte den Besuch bald einplanen.",
+      "excerpt": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endet bald: Sie ist nur noch bis 7. Februar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "katharina-sieverding-joseph-beuys-2026-ende",
+      "occasion": "ende",
+      "exhibitionId": "katharina-sieverding-joseph-beuys-2026",
+      "venueId": "museum-schloss-moyland",
+      "date": "2027-02-08",
+      "kind": "anlegen",
+      "expectedTitle": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "context": {
+        "exhibition": {
+          "title": "Katharina Sieverding & Joseph Beuys",
+          "type": "solo",
+          "startDate": "2026-10-11",
+          "endDate": "2027-02-07",
+          "description": "Katharina Sieverding tritt in den Dialog mit ihrem ehemaligen Professor Joseph Beuys; Fokus auf ihre Zeit an der Düsseldorfer Kunstakademie, u. a. mit der Filmarbeit Eigenbewegung von 1969."
+        },
+        "venue": {
+          "name": "Stiftung Museum Schloss Moyland – Sammlung van der Grinten – Joseph Beuys Archiv des Landes Nordrhein-Westfalen",
+          "shortName": "Schloss Moyland",
+          "city": "Bedburg-Hau",
+          "website": "https://moyland.de/"
+        },
+        "photographers": [
+          {
+            "name": "Katharina Sieverding",
+            "bio": null
+          }
+        ]
+      },
+      "title": "Katharina Sieverding & Joseph Beuys in Bedburg-Hau",
+      "text": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endete am 7. Februar 2027; sie lief seit 11. Oktober 2026. Katharina Sieverding tritt darin in den Dialog mit ihrem ehemaligen Professor Joseph Beuys. Im Fokus steht ihre Zeit an der Düsseldorfer Kunstakademie, unter anderem mit der Filmarbeit „Eigenbewegung“ von 1969. Gezeigt wurden Arbeiten von Katharina Sieverding. Die Einzelausstellung findet im Schloss Moyland in Bedburg-Hau statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Die Ausstellung „Katharina Sieverding & Joseph Beuys“ im Schloss Moyland endete am 7. Februar 2027; sie lief seit 11. Oktober 2026.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "gyptis-protis-2026-neu",
+      "occasion": "neu",
+      "exhibitionId": "gyptis-protis-2026",
+      "venueId": "fotoraum-koeln",
+      "date": "2026-12-04",
+      "kind": "anlegen",
+      "expectedTitle": "GYPTIS & PROTIS in Köln",
+      "context": {
+        "exhibition": {
+          "title": "GYPTIS & PROTIS",
+          "type": "solo",
+          "startDate": "2026-11-21",
+          "endDate": "2027-01-10",
+          "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles."
+        },
+        "venue": {
+          "name": "fotoraum köln",
+          "shortName": "fotoraum köln",
+          "city": "Köln",
+          "website": "https://www.fotoraum-koeln.de/"
+        },
+        "photographers": [
+          {
+            "name": "Yohanne Lamoulère",
+            "bio": null
+          }
+        ]
+      },
+      "title": "GYPTIS & PROTIS in Köln",
+      "text": "Neu im fotoraum köln: Die Ausstellung „GYPTIS & PROTIS“ läuft vom 21. November 2026 bis 10. Januar 2027. Die Dokumentarfotografin Yohanne Lamoulère porträtiert darin die urbanen Peripherien von Marseille, wo sie lebt, und erzählt von Menschen in abgelegenen Stadtteilen. Ein Besuch lohnt sich für alle, die sich für das Werk von Yohanne Lamoulère interessieren. Informationen zu Öffnungszeiten und Eintritt gibt es beim fotoraum köln.",
+      "excerpt": "Neu im fotoraum köln: Die Ausstellung „GYPTIS & PROTIS“ läuft vom 21. November 2026 bis 10. Januar 2027.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "gyptis-protis-2026-eroeffnung",
+      "occasion": "eroeffnung",
+      "exhibitionId": "gyptis-protis-2026",
+      "venueId": "fotoraum-koeln",
+      "date": "2026-11-21",
+      "kind": "anlegen",
+      "expectedTitle": "GYPTIS & PROTIS in Köln",
+      "context": {
+        "exhibition": {
+          "title": "GYPTIS & PROTIS",
+          "type": "solo",
+          "startDate": "2026-11-21",
+          "endDate": "2027-01-10",
+          "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles."
+        },
+        "venue": {
+          "name": "fotoraum köln",
+          "shortName": "fotoraum köln",
+          "city": "Köln",
+          "website": "https://www.fotoraum-koeln.de/"
+        },
+        "photographers": [
+          {
+            "name": "Yohanne Lamoulère",
+            "bio": null
+          }
+        ]
+      },
+      "title": "GYPTIS & PROTIS in Köln",
+      "text": "Am 21. November 2026 beginnt im fotoraum köln die Ausstellung „GYPTIS & PROTIS“, sie ist bis 10. Januar 2027 zu sehen. Die Dokumentarfotografin Yohanne Lamoulère porträtiert darin die urbanen Peripherien von Marseille, wo sie lebt, und erzählt von Menschen in abgelegenen Stadtteilen. Zu sehen sind Arbeiten von Yohanne Lamoulère. Die Einzelausstellung findet im fotoraum köln in Köln statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Am 21. November 2026 beginnt im fotoraum köln die Ausstellung „GYPTIS & PROTIS“, sie ist bis 10. Januar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "gyptis-protis-2026-endet-bald",
+      "occasion": "endet-bald",
+      "exhibitionId": "gyptis-protis-2026",
+      "venueId": "fotoraum-koeln",
+      "date": "2026-12-27",
+      "kind": "anlegen",
+      "expectedTitle": "GYPTIS & PROTIS in Köln",
+      "context": {
+        "exhibition": {
+          "title": "GYPTIS & PROTIS",
+          "type": "solo",
+          "startDate": "2026-11-21",
+          "endDate": "2027-01-10",
+          "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles."
+        },
+        "venue": {
+          "name": "fotoraum köln",
+          "shortName": "fotoraum köln",
+          "city": "Köln",
+          "website": "https://www.fotoraum-koeln.de/"
+        },
+        "photographers": [
+          {
+            "name": "Yohanne Lamoulère",
+            "bio": null
+          }
+        ]
+      },
+      "title": "GYPTIS & PROTIS in Köln",
+      "text": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endet bald: Sie ist nur noch bis 10. Januar 2027 zu sehen. Die Dokumentarfotografin Yohanne Lamoulère porträtiert darin die urbanen Peripherien von Marseille, wo sie lebt, und erzählt von Menschen in abgelegenen Stadtteilen. Wer die Arbeiten von Yohanne Lamoulère noch sehen möchte, sollte den Besuch bald einplanen. Die Einzelausstellung findet im fotoraum köln in Köln statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endet bald: Sie ist nur noch bis 10. Januar 2027 zu sehen.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "id": "gyptis-protis-2026-ende",
+      "occasion": "ende",
+      "exhibitionId": "gyptis-protis-2026",
+      "venueId": "fotoraum-koeln",
+      "date": "2027-01-11",
+      "kind": "anlegen",
+      "expectedTitle": "GYPTIS & PROTIS in Köln",
+      "context": {
+        "exhibition": {
+          "title": "GYPTIS & PROTIS",
+          "type": "solo",
+          "startDate": "2026-11-21",
+          "endDate": "2027-01-10",
+          "description": "Dokumentarfotografie von Yohanne Lamoulère über die urbanen Peripherien Marseilles."
+        },
+        "venue": {
+          "name": "fotoraum köln",
+          "shortName": "fotoraum köln",
+          "city": "Köln",
+          "website": "https://www.fotoraum-koeln.de/"
+        },
+        "photographers": [
+          {
+            "name": "Yohanne Lamoulère",
+            "bio": null
+          }
+        ]
+      },
+      "title": "GYPTIS & PROTIS in Köln",
+      "text": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endete am 10. Januar 2027; sie lief seit 21. November 2026. Die Dokumentarfotografin Yohanne Lamoulère porträtiert darin die urbanen Peripherien von Marseille, wo sie lebt, und erzählt von Menschen in abgelegenen Stadtteilen. Gezeigt wurden Arbeiten von Yohanne Lamoulère. Die Einzelausstellung findet im fotoraum köln in Köln statt und ist dort in den Ausstellungsräumen des Hauses zu sehen.",
+      "excerpt": "Die Ausstellung „GYPTIS & PROTIS“ im fotoraum köln endete am 10. Januar 2027; sie lief seit 21. November 2026.",
+      "problems": [],
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "orphans": []
+}

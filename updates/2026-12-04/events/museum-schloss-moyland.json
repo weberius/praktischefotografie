@@ -1,0 +1,59 @@
+{
+  "venueId": "museum-schloss-moyland",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "guided_tour",
+        "title": "Öffentliche Kuratorenführung: Katharina Sieverding & Joseph Beuys",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "venueId": "museum-schloss-moyland",
+        "city": "Bedburg-Hau",
+        "isCommercial": false,
+        "website": "https://moyland.de/veranstaltungen/",
+        "id": "oeffentliche-kuratorenfuehrung-katharina-sieverding-joseph-beuys-2026"
+      },
+      "evidence": {
+        "url": "https://moyland.de/veranstaltungen/",
+        "excerpt": "Öffentliche Kuratorenführung: Katharina Sieverding & Joseph Beuys Fr., 04.12.2026 15:00-16:00 Uhr"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "guided_tour",
+        "title": "Öffentliche Führung: Katharina Sieverding & Joseph Beuys",
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "startTime": "15:00",
+        "endTime": "16:00",
+        "venueId": "museum-schloss-moyland",
+        "city": "Bedburg-Hau",
+        "isCommercial": false,
+        "website": "https://moyland.de/veranstaltungen/",
+        "id": "oeffentliche-fuehrung-katharina-sieverding-joseph-beuys-2026"
+      },
+      "evidence": {
+        "url": "https://moyland.de/veranstaltungen/",
+        "excerpt": "Öffentliche Führung: Katharina Sieverding & Joseph Beuys So., 06.12.2026 15:00-16:00 Uhr"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}

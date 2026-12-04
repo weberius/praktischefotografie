@@ -1,0 +1,28 @@
+{
+  "venueId": "kaune-contemporary-koeln",
+  "fetchedAt": "2026-12-04",
+  "changes": [],
+  "rejected": [
+    {
+      "dataset": "exhibitions",
+      "op": "add",
+      "record": {
+        "title": "ANTHROPOSCAPE",
+        "startDate": "2026-09-16",
+        "endDate": "2027-01-17",
+        "type": "solo",
+        "photographerIds": [
+          "hans-georg-esch"
+        ],
+        "description": "Buchskulptur und umfassendste Werkschau des Architekturfotografen Hans Georg Esch mit 226 Bildwerken.",
+        "venueId": "kaune-contemporary-koeln"
+      },
+      "evidence": {
+        "url": "https://www.kaunegallery.com/exhibitions/hg-esch-anthroposcape/",
+        "excerpt": "HG Esch ANTHROPOSCAPE 16.09.2026 – 17.01.2027 Eine Buchskulptur — die umfassendste Werkschau des Architekturfotografen Hans Georg Esch"
+      },
+      "id": "c1",
+      "reason": "Dublette: Datensatz ist bereits vorhanden"
+    }
+  ]
+}

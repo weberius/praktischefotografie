@@ -2531,5 +2531,25 @@
   {
     "id": "benno-schlicht",
     "name": "Benno Schlicht"
+  },
+  {
+    "name": "Gisèle Freund",
+    "id": "gisele-freund"
+  },
+  {
+    "name": "Rogi André",
+    "id": "rogi-andre"
+  },
+  {
+    "name": "Madame d’Ora",
+    "id": "madame-d-ora"
+  },
+  {
+    "name": "Katharina Sieverding",
+    "id": "katharina-sieverding"
+  },
+  {
+    "name": "Yohanne Lamoulère",
+    "id": "yohanne-lamoulere"
   }
 ]

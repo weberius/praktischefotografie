@@ -136,7 +136,8 @@
     "isCommercial": false,
     "description": "Beginn 18:00 Uhr.",
     "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
-    "id": "kuratorinnenfuehrung-2026"
+    "id": "kuratorinnenfuehrung-2026",
+    "startTime": "18:00"
   },
   {
     "title": "Öffentliche Führung Landschaft und Architektur im Werk von August Sander",
@@ -148,7 +149,8 @@
     "isCommercial": false,
     "description": "Beginn 15:00 Uhr. Kosten inkl. Eintritt: 8,50 €, erm. 6 € (sonntags, laut Seite).",
     "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
-    "id": "oeffentliche-fuehrung-landschaft-und-architektur-im-werk-von-august-sander-2026"
+    "id": "oeffentliche-fuehrung-landschaft-und-architektur-im-werk-von-august-sander-2026",
+    "startTime": "15:00"
   },
   {
     "title": "Öffentliche Führung",
@@ -160,7 +162,8 @@
     "isCommercial": false,
     "description": "Beginn 15:00 Uhr. Kosten inkl. Eintritt: 8,50 €, erm. 6 € (sonntags, laut Seite).",
     "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
-    "id": "oeffentliche-fuehrung-2026"
+    "id": "oeffentliche-fuehrung-2026",
+    "startTime": "15:00"
   },
   {
     "title": "Führung im Bunker K101",
@@ -553,5 +556,83 @@
     "description": "Familienführung: interaktiver, spielerischer Museumsrundgang mit künstlerischem Teil im Kaiser Wilhelm Museum. Mit der Krefelder Familienkarte ist der Eintritt frei.",
     "website": "https://kunstmuseenkrefeld.de/de/Program/2026/11/Kunst-Fuer-Klein-Und-Gross-Fuehrung-Kunterbunt-Und-Riesengross",
     "id": "kunterbunt-und-riesengross-2026"
+  },
+  {
+    "eventType": "guided_tour",
+    "venueId": "photographische-sammlung-koeln",
+    "city": "Köln",
+    "isCommercial": false,
+    "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+    "title": "Philosophische Führung",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "startTime": "17:00",
+    "description": "Philosophische Führung zum Werk von August Sander (Lebensrealität(en) in August Sanders Werk).",
+    "id": "philosophische-fuehrung-2026"
+  },
+  {
+    "eventType": "guided_tour",
+    "venueId": "photographische-sammlung-koeln",
+    "city": "Köln",
+    "isCommercial": false,
+    "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+    "title": "Öffentliche Führung durch die Ausstellung \"August Sander zum 150. Geburtstag\"",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "startTime": "15:00",
+    "description": "Sonntagsführung durch die Ausstellung. Kosten inkl. Eintritt: 8,50 €, erm. 6 € (laut Seite).",
+    "id": "oeffentliche-fuehrung-durch-die-ausstellung-august-sander-zum-150-geburtstag-2026-4"
+  },
+  {
+    "eventType": "workshop",
+    "title": "Workshop: Polaroid Art Paris",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "11:15",
+    "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+    "city": "Bonn",
+    "isCommercial": false,
+    "website": "https://www.lvr.de/landesmuseum-bonn/",
+    "description": "Workshop zur analogen Fotografie und Sofortbildkamera (Polaroid). Ticketbuchung über den Ticketshop.",
+    "id": "workshop-polaroid-art-paris-2026"
+  },
+  {
+    "eventType": "guided_tour",
+    "title": "Führung am freien Freitag: Fluchtpunkt Paris",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "startTime": "16:00",
+    "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+    "city": "Bonn",
+    "isCommercial": false,
+    "website": "https://www.lvr.de/landesmuseum-bonn/",
+    "description": "Führung zum Paris der 1920er-Jahre mit Fotografinnen und Kunstschaffenden.",
+    "id": "fuehrung-am-freien-freitag-fluchtpunkt-paris-2026"
+  },
+  {
+    "eventType": "guided_tour",
+    "title": "Öffentliche Kuratorenführung: Katharina Sieverding & Joseph Beuys",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venueId": "museum-schloss-moyland",
+    "city": "Bedburg-Hau",
+    "isCommercial": false,
+    "website": "https://moyland.de/veranstaltungen/",
+    "id": "oeffentliche-kuratorenfuehrung-katharina-sieverding-joseph-beuys-2026"
+  },
+  {
+    "eventType": "guided_tour",
+    "title": "Öffentliche Führung: Katharina Sieverding & Joseph Beuys",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "venueId": "museum-schloss-moyland",
+    "city": "Bedburg-Hau",
+    "isCommercial": false,
+    "website": "https://moyland.de/veranstaltungen/",
+    "id": "oeffentliche-fuehrung-katharina-sieverding-joseph-beuys-2026"
   }
 ]

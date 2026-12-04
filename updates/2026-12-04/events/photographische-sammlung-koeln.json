@@ -1,0 +1,110 @@
+{
+  "venueId": "photographische-sammlung-koeln",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "events",
+      "op": "update",
+      "recordId": "kuratorinnenfuehrung-2026",
+      "values": {
+        "startTime": "18:00"
+      },
+      "evidence": {
+        "url": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "excerpt": "Kuratorinnenführung Donnerstag, 03.12.2026, 18:00 Uhr"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "update",
+      "recordId": "oeffentliche-fuehrung-landschaft-und-architektur-im-werk-von-august-sander-2026",
+      "values": {
+        "startTime": "15:00"
+      },
+      "evidence": {
+        "url": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "excerpt": "Öffentliche Führung Landschaft und Architektur im Werk von August Sander Sonntag, 06.12.2026, 15:00 Uhr"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "update",
+      "recordId": "oeffentliche-fuehrung-2026",
+      "values": {
+        "startTime": "15:00"
+      },
+      "evidence": {
+        "url": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "excerpt": "Öffentliche Führung Sonntag, 13.12.2026, 15:00 Uhr"
+      },
+      "id": "c3",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "guided_tour",
+        "venueId": "photographische-sammlung-koeln",
+        "city": "Köln",
+        "isCommercial": false,
+        "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "title": "Philosophische Führung",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "startTime": "17:00",
+        "description": "Philosophische Führung zum Werk von August Sander (Lebensrealität(en) in August Sanders Werk).",
+        "id": "philosophische-fuehrung-2026"
+      },
+      "evidence": {
+        "url": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "excerpt": "Philosophische Führung Lebensrelität(en) in August Sanders Werk Sonntag, 13.12.2026, 17:00 Uhr"
+      },
+      "id": "c4",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "guided_tour",
+        "venueId": "photographische-sammlung-koeln",
+        "city": "Köln",
+        "isCommercial": false,
+        "website": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "title": "Öffentliche Führung durch die Ausstellung \"August Sander zum 150. Geburtstag\"",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "startTime": "15:00",
+        "description": "Sonntagsführung durch die Ausstellung. Kosten inkl. Eintritt: 8,50 €, erm. 6 € (laut Seite).",
+        "id": "oeffentliche-fuehrung-durch-die-ausstellung-august-sander-zum-150-geburtstag-2026-4"
+      },
+      "evidence": {
+        "url": "https://photographie-stiftungkultur.de/programm/fuehrungen-und-veranstaltungen",
+        "excerpt": "Öffentliche Führung durch die Ausstellung \"August Sander zum 150. Geburtstag\" Sonntag, 20.12.2026, 15:00 Uhr"
+      },
+      "id": "c5",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}

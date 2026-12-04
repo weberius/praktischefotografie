@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-04",
+  "offline": false,
+  "venues": [
+    {
+      "venueId": "fotografie-forum-monschau",
+      "status": "abgerufen",
+      "pages": 9,
+      "fetched": 9,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "makk-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "museum-ludwig-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "photographische-sammlung-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "photobookmuseum-koeln",
+      "status": "abgerufen",
+      "pages": 2,
+      "fetched": 2,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kunst-und-museumsbibliothek-koeln",
+      "status": "übersprungen",
+      "pages": 0,
+      "fetched": 0,
+      "cached": 0,
+      "errors": [],
+      "notes": [
+        "https://www.museenkoeln.de/kunst-und-museumsbibliothek/: Weiterleitung auf andere Website (kunst-und-museumsbibliothek.de) nicht verfolgt: https://www.museen.koeln/kunst-und-museumsbibliothek/ → https://kunst-und-museumsbibliothek.de/"
+      ]
+    },
+    {
+      "venueId": "rheinisches-bildarchiv-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "zander-galerie-koeln",
+      "status": "fehlgeschlagen",
+      "pages": 0,
+      "fetched": 0,
+      "cached": 0,
+      "errors": [
+        {
+          "url": "https://zandergalerie.com/",
+          "reason": "HTTP 403"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "venueId": "galerie-lichtblick-koeln",
+      "status": "abgerufen",
+      "pages": 3,
+      "fetched": 3,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kaune-contemporary-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kunstpalast-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "nrw-forum-duesseldorf",
+      "status": "abgerufen",
+      "pages": 6,
+      "fetched": 6,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "museum-folkwang-essen",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "ruhr-museum-essen",
+      "status": "abgerufen",
+      "pages": 9,
+      "fetched": 9,
+      "cached": 0,
+      "errors": [],
+      "notes": [
+        "https://ruhrmuseum.de/veranstaltungen/kalender/oef-einladung-zum-bilderhaengen/date/353229?cHash=9ca53e91fc4e5fc565458ac030ad4f53: laut robots.txt nicht erlaubt"
+      ]
+    },
+    {
+      "venueId": "folkwang-universitaet-der-kuenste-essen",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "isg-fotoarchiv-gelsenkirchen",
+      "status": "abgerufen",
+      "pages": 1,
+      "fetched": 1,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "museum-ostwall-dortmund",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "galerie-m-duisburg",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "museum-dkm-duisburg",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": [
+        "Weiterleitung verfolgt: https://landesmuseum-bonn.lvr.de/ → https://www.lvr.de/landesmuseum-bonn/"
+      ]
+    },
+    {
+      "venueId": "museum-schloss-moyland",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "fotoraum-koeln",
+      "status": "abgerufen",
+      "pages": 6,
+      "fetched": 6,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "michael-horbach-stiftung",
+      "status": "abgerufen",
+      "pages": 3,
+      "fetched": 3,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "forum-fuer-fotografie-koeln",
+      "status": "fehlgeschlagen",
+      "pages": 0,
+      "fetched": 0,
+      "cached": 0,
+      "errors": [
+        {
+          "url": "https://de.forum-fotografie.info/",
+          "reason": "nicht abgerufen, robots.txt nicht lesbar (Weiterleitung auf andere Website (www.forum-fotografie.info) nicht verfolgt: https://de.forum-fotografie.info/robots.txt → https://www.forum-fotografie.info/)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "venueId": "kunstmuseum-bonn",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "k20-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "k21-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "stadtmuseum-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "filmmuseum-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "leica-galerie-duesseldorf",
+      "status": "abgerufen",
+      "pages": 7,
+      "fetched": 7,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "galerie-noir-blanche-duesseldorf",
+      "status": "abgerufen",
+      "pages": 8,
+      "fetched": 8,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "galerie-voss-duesseldorf",
+      "status": "abgerufen",
+      "pages": 5,
+      "fetched": 5,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "lumas-duesseldorf",
+      "status": "abgerufen",
+      "pages": 5,
+      "fetched": 5,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "sammlung-philara-duesseldorf",
+      "status": "abgerufen",
+      "pages": 5,
+      "fetched": 5,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "plan-d-produzentengalerie-duesseldorf",
+      "status": "abgerufen",
+      "pages": 1,
+      "fetched": 1,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "gerhart-hauptmann-haus-duesseldorf",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "polnisches-institut-duesseldorf",
+      "status": "fehlgeschlagen",
+      "pages": 0,
+      "fetched": 0,
+      "cached": 0,
+      "errors": [
+        {
+          "url": "https://instytutpolski.pl/duesseldorf/",
+          "reason": "nicht abgerufen, robots.txt nicht lesbar (Zeitüberschreitung nach 15 s)"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "venueId": "projektraum-fotografie-dortmund",
+      "status": "abgerufen",
+      "pages": 5,
+      "fetched": 5,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kulturort-depot-dortmund",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kunsthalle-dortmund",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "fh-dortmund-design-dortmund",
+      "status": "abgerufen",
+      "pages": 9,
+      "fetched": 9,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "japanisches-kulturinstitut-koeln",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "gasometer-oberhausen",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "camera-obscura-muelheim-an-der-ruhr",
+      "status": "abgerufen",
+      "pages": 8,
+      "fetched": 8,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "von-der-heydt-museum-wuppertal",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "kunstmuseen-krefeld",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    },
+    {
+      "venueId": "lwl-museum-fuer-kunst-und-kultur-muenster",
+      "status": "abgerufen",
+      "pages": 10,
+      "fetched": 10,
+      "cached": 0,
+      "errors": [],
+      "notes": []
+    }
+  ]
+}

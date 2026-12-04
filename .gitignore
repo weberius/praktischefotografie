@@ -63,3 +63,4 @@ Thumbs.db
 
 # --- Datenaktualisierung: abgerufene Seiten (Snapshots), nicht versionieren (ADR-006) ---
 /.cache/
+.aider*

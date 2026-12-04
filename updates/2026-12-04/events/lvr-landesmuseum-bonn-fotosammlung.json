@@ -1,0 +1,59 @@
+{
+  "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+  "fetchedAt": "2026-12-04",
+  "changes": [
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "workshop",
+        "title": "Workshop: Polaroid Art Paris",
+        "startDate": "2026-12-06",
+        "endDate": "2026-12-06",
+        "startTime": "11:15",
+        "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+        "city": "Bonn",
+        "isCommercial": false,
+        "website": "https://www.lvr.de/landesmuseum-bonn/",
+        "description": "Workshop zur analogen Fotografie und Sofortbildkamera (Polaroid). Ticketbuchung über den Ticketshop.",
+        "id": "workshop-polaroid-art-paris-2026"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "06.12.2026, 11:15 Uhr – 07.02.2027, 11:15 Uhr Workshop: Polaroid Art Paris Der Workshop widmet sich der analogen Fotografie und der Sofortbildkamera"
+      },
+      "id": "c1",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    },
+    {
+      "dataset": "events",
+      "op": "add",
+      "record": {
+        "eventType": "guided_tour",
+        "title": "Führung am freien Freitag: Fluchtpunkt Paris",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "startTime": "16:00",
+        "venueId": "lvr-landesmuseum-bonn-fotosammlung",
+        "city": "Bonn",
+        "isCommercial": false,
+        "website": "https://www.lvr.de/landesmuseum-bonn/",
+        "description": "Führung zum Paris der 1920er-Jahre mit Fotografinnen und Kunstschaffenden.",
+        "id": "fuehrung-am-freien-freitag-fluchtpunkt-paris-2026"
+      },
+      "evidence": {
+        "url": "https://www.lvr.de/landesmuseum-bonn/",
+        "excerpt": "04.12.2026, 16:00 Uhr – 05.02.2027, 16:00 Uhr Führung am freien Freitag: Fluchtpunkt Paris"
+      },
+      "id": "c2",
+      "kind": "ergänzt",
+      "conflict": false,
+      "approved": true,
+      "appliedAt": "2026-12-04"
+    }
+  ],
+  "rejected": []
+}
